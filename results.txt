@@ -1,0 +1,36 @@
+Name the exact reply
+  cache on, Wi-Fi, same question order           602 of 629    95.7%
+  cache on, Wi-Fi, mixed order  (headline)       628 of 630    99.7%
+    same, Wi-Fi noise left in                    611 of 630    97.0%
+  cache off                                       45 of 313    14.4%
+  no experts                                     213 of 314    67.8%
+  cache on, metronome                              0 of 314     0.0%
+
+With the two unrelated leaks removed
+  cache on, Wi-Fi, mixed order                   624 of 630    99.0%
+  cache off                                        0 of 313     0.0%
+  no experts                                       9 of 314     2.9%
+
+Tokens needed (cache on, Wi-Fi)
+  25: 42.5%   50: 79.7%   75: 91.7%   100: 95.9%   150: 98.1%   200: 98.6%   249: 99.7%
+  joined mid-reply, 100 tokens, start unknown    591 of 630    93.8%
+
+Replies it does not know (cache on, Wi-Fi)
+  5% false alarms: still catches 97.8% of the known ones
+  1% false alarms: still catches 96.3% of the known ones
+
+Held-back characters (no experts, no cache)
+  replies with a pause of 2-3 tokens: 199 of 199 named.   without: 14 of 115
+  what came after the pause in 50 replies: 77 of 77 were emoji or other non-ASCII characters
+
+Median ms per token: cache on 17.5, cache off 30.4, metronome 20.0
+Whole stream: 4.7 s without the metronome, 6.4 s with it (36% longer)
+Charts written to figures/
+
+Guess the topic of a reply it has never seen (7 topics, chance 14.3%; code left out because it is easy)
+  cache on, 2,080 questions                     linear  28.3%   forest  29.0%   n 1796
+  cache off, 200 questions                      linear  13.7%   forest  13.1%   n 175
+  no experts, 200 questions                     linear  12.6%   forest  14.3%   n 175
+  cache on, encrypted and padded, no Wi-Fi      linear  25.9%   forest  29.3%   n 552
+  cache on, encrypted and padded, over Wi-Fi    linear  17.6%   forest  20.3%   n 551
+  metronome                                     linear  13.5%   forest  13.1%   n 274

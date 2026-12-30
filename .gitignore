@@ -1,0 +1,4 @@
+__pycache__/
+*.log
+/heard_*.jsonl
+/collect/heard_*.jsonl
